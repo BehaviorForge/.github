@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>BehaviorForge — an anvil and three sparks</title>
+  <rect width="128" height="128" fill="#f3eddf"/>
+  <g stroke="#282c29" stroke-linecap="round" stroke-linejoin="round" stroke-width="5">
+    <path d="M17 49 L42 49 L42 43 L111 43 L111 59 L96 60 Q94 70 84 73 Q81 85 95 89 L99 99 L39 99 L43 89 Q57 85 55 73 L47 68 Q29 67 17 49 Z" fill="#343a36"/>
+    <path d="M42 43 H111 V56 H42 Z" fill="#c88656"/>
+    <path d="M48 94 L51 94 M59 94 H82 M30 55 Q34 60 41 61" stroke="#f3eddf" stroke-width="3"/>
+    <path d="M47 31 L39 24 M62 26 L61 15 M76 30 L83 21" stroke="#ae5029"/>
+  </g>
+</svg>
